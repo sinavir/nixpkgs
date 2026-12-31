@@ -27,6 +27,7 @@
   grafana-worldmap-panel = callPackage ./grafana-worldmap-panel { };
   influxdb = callPackage ./influxdb { };
   jaeger = callPackage ./jaeger { };
+  tamirsuliman-weathermap-panel = callPackage ./tamirsuliman-weathermap-panel { };
   loki = callPackage ./loki { };
   marcusolsson-calendar-panel = callPackage ./marcusolsson-calendar-panel { };
   marcusolsson-csv-datasource = callPackage ./marcusolsson-csv-datasource { };
